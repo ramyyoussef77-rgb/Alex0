@@ -1,0 +1,5 @@
+{
+  "name": "My Alex App Dashboard",
+  "description": "A web-based dashboard prototype for the My Alex mobile app, showcasing its core features like news, events, and local services for Alexandria.",
+  "requestFramePermissions": []
+}
